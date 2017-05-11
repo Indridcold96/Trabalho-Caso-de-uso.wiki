@@ -6,7 +6,7 @@ Efetuar o Cadastro de Disciplinas
 
 ATORES
 
-Funcionário da secretária
+1. Funcionário da secretária
 
 PRÉ-CONDIÇÕES
 
