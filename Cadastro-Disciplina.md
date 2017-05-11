@@ -10,8 +10,8 @@ Funcionário da secretária
 
 PRÉ-CONDIÇÕES
 
--Cadastro de professores
--Cadastro de Curso
+- Cadastro de professores
+- Cadastro de Curso
 
 FLUXO PRINCIPAL
 
