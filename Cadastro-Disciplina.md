@@ -15,8 +15,8 @@ PRÉ-CONDIÇÕES
 
 FLUXO PRINCIPAL
 
-Usuário acessa a página de cadastros
-sistema abre a área de cadastros
+1. Usuário acessa a página de cadastros
+2. sistema abre a área de cadastros
 Usuário cria uma nova categoria para a disciplina
 sistema analisa a requisição
 usuário usa a opção "INCLUIR" para associar um professor a disciplina
