@@ -22,9 +22,20 @@ Efetuar o cadastro de aluno
 
 ### FLUXOS ALTERNATIVOS
 
-1. Sistema verifica as informações de acordo com as regras de negócio
-2. O sistema exibe a mensagem "Aluno já cadastrado, por favor reveja as informações preenchidas e tente novamente"
-3. O sistema retorna ao
+### FLUXOS ALTERNATIVOS
+
+- Duplicidade
+
+1. O sistema verifica as informações conforme as regras de negocio
+2. O sistema exibe a mensagem " Já existe um professor cadastrado com essas informações, por favor tente novamente"
+3. O sistema retorna a página de cadastro
+
+- Falta de informações
+
+1. O sistema verifica as informações conforme as regras de negócio
+2. o sistema exibe a mensagem " Alguns dos campos obrigatórios não foram preenchidos, por favor tente novamente"
+3. O sistema retorna a página de cadastro
+
 
 ### ESTRUTURA DE DADOS
 
