@@ -1,17 +1,17 @@
-Descrição
+### DESCRIÇÃO
 
 Efetuar o cadastro de turma
 
-Atores
+### ATORES
 
 1. Funcionário da Secretária
 
-Pré-condições
+### PRÉ-CONDIÇÕES
 
 - Cadastro de curso
 - Cadastro de disciplina
 
-Fluxo Principal
+### FLUXO PRINCIPAL
 
 1. Usuário acessa o cadastro de turmas
 2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
@@ -21,12 +21,12 @@ Fluxo Principal
 6. Sistema valida as informações de acordo com as regras: RN1, RN2
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
-Fluxos Alternativos
+### FLUXOS ALTERNATIVOS
 
 1. Sistema valida regra de negócio RN1
 2. Sistema exibe mensagem "Já existe turma com o mesmo nome"
 
-Estrutura de Dados
+### ESTRUTURA DE DADOS
 
 Turma
 
@@ -36,7 +36,7 @@ Turma
 - Disciplina
 - Ano letivo
 
-Regras de Negócio
+### REGRAS DE NEGÓCIO
 
 (RN1) Validar o nome da turma
 
