@@ -1,19 +1,17 @@
-Cadastro de Disciplina
-
-DESCRIÇÃO
+### DESCRIÇÃO
 
 Efetuar o Cadastro de Disciplinas
 
-ATORES
+### ATORES
 
 1. Funcionário da secretária
 
-PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 
 - Cadastro de professores
 - Cadastro de Curso
 
-FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
 
 1. Usuário acessa a página de cadastros
 2. sistema abre a área de cadastros
@@ -25,12 +23,12 @@ FLUXO PRINCIPAL
 8. usuário salva as informações preenchidas
 9. sistema analisa as informações e as válida conforme a regras
 
-FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 
 1. Sistema valida a disciplina conforme a regra RN1
 2. Sistema exibe a mensagem" Já existe uma disciplina com esse nome"
 
-ESTRUTURA DE DADOS
+### ESTRUTURA DE DADOS
 
 Disciplina
 
@@ -38,7 +36,7 @@ Disciplina
 - Professor
 - Cursos
 
-REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 (RN1) Validar o nome da disciplina
 
