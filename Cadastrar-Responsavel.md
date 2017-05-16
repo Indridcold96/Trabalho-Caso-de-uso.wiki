@@ -18,9 +18,19 @@ Efetuar o cadastro de responsáveis
 
 ### FLUXOS ALTERNATIVOS
 
+### FLUXOS ALTERNATIVOS
+
+- Duplicidade
+
 1. O sistema verifica as informações conforme as regras de negocio
-2. O sistema exibe a mensagem " já existe alguém cadastrado com esses dados, por favor tente novamente"
-3. O sistema retorna à página de campos
+2. O sistema exibe a mensagem " Já existe um professor cadastrado com essas informações, por favor tente novamente"
+3. O sistema retorna a página de cadastro
+
+- Falta de informações
+
+1. O sistema verifica as informações conforme as regras de negócio
+2. o sistema exibe a mensagem " Alguns dos campos obrigatórios não foram preenchidos, por favor tente novamente"
+3. O sistema retorna a página de cadastro
 
 ### ESTRUTURA DE DADOS
 
