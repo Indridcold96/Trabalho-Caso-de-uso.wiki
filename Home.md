@@ -8,6 +8,6 @@ Cadastros
 
 Acadêmico
 
--[Enturmar Aluno](Enturmar-aluno)
--[Digitar nota das avaliações](Digitar-nota-das-avaliações)
--[Digitar nota dos trabalhos](Digitar-nota-dos-trabalhos)
+- [Enturmar Aluno](Enturmar-aluno)
+- [Digitar nota das avaliações](Digitar-nota-das-avaliações)
+- [Digitar nota dos trabalhos](Digitar-nota-dos-trabalhos)
