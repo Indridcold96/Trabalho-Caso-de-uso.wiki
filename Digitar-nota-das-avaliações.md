@@ -1,8 +1,7 @@
-# TITULO
-
-### Digitar nota das avaliações
+# Digitar nota das avaliações
 
 ### DESCRIÇÃO
+
 Insere a nota de avaliações previamente corrigidas
 
 ### ATORES
@@ -61,6 +60,6 @@ Insere a nota de avaliações previamente corrigidas
 
 ### REGRAS DE NEGÓCIO
 
-**(RN1)** O sistema não deve admitir notas duplicadas
-**(RN2)** O sistema não deve permitir a digitação de uma nota que o aluno não possui
-**(RN3)** O sistema não deve permitir a inclusão de uma nota associada a um aluno inválido ou inexistente
+- (RN1)O sistema não deve admitir notas duplicadas
+- (RN2)O sistema não deve permitir a digitação de uma nota que o aluno não possui
+- (RN3)O sistema não deve permitir a inclusão de uma nota associada a um aluno inválido ou inexistente
