@@ -22,9 +22,10 @@ Agenda uma avaliação
 2. O sistema verifica o ID do professor
 3. O sistema verifica a disciplina associada
 4. O usuário entra no sistema turma
-5. O usuário agenda uma avaliação ou trabalho
-6. O sistema verifica a integridade do agendamento
-7. O sistema exibe a mensagem "Atividade agendada com sucesso, um código foi gerado e armazenado"
+5. O sistema verifica os dados da turma
+6. O usuário agenda uma avaliação ou trabalho
+7. O sistema verifica a integridade do agendamento
+8. O sistema exibe a mensagem "Atividade agendada com sucesso, um código foi gerado e armazenado"
 
 ### FLUXOS ALTERNATIVOS
 
