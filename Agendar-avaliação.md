@@ -28,7 +28,7 @@ Agenda uma avaliação
 
 ### FLUXOS ALTERNATIVOS
 
-- Já existe uma atividade nesse dia
+- Já existe uma atividade nesse dia por esse professor
 
 1. O usuário agenda uma avaliação ou trabalho
 2. O sistema verifica a integridade do agendamento
@@ -44,5 +44,5 @@ Agenda uma avaliação
 
 ### REGRAS DE NEGÓCIO
 
-- (RN1)O sistema não deve permitir o agendamento de mais que uma atividade no mesmo dia
+- (RN1)O sistema não deve permitir o agendamento de mais que uma atividade no mesmo dia para o mesmo professor
 - (RN2)O sistema não deve permitir um agendamento com o mesmo código de atividade
