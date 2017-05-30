@@ -51,7 +51,7 @@ Insere a nota de avaliações previamente corrigidas
 3. O sistema exibe a mensagem "Aluno inexistente ou inválido"
 4. O Sistema volta a tela inicial
 
-1. o usuário entra nas turmas e seleciona o
+### REGRAS DE NEGÓCIO
 
 - Nome do aluno
 - Disciplina
@@ -61,4 +61,6 @@ Insere a nota de avaliações previamente corrigidas
 
 ### REGRAS DE NEGÓCIO
 
-**(RN1)** {Regra de negócio 1)
+**(RN1)** O sistema não deve admitir notas duplicadas
+**(RN2)** O sistema não deve permitir a digitação de uma nota que o aluno não possui
+**(RN3)** O sistema não deve permitir a inclusão de uma nota associada a um aluno inválido ou inexistente
